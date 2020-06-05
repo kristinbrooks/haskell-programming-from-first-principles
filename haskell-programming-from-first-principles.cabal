@@ -1,0 +1,62 @@
+cabal-version: 1.12
+
+-- This file has been generated from package.yaml by hpack version 0.33.0.
+--
+-- see: https://github.com/sol/hpack
+--
+-- hash: ec982b2716d9d4dff648b83b5598326e04c8eb3b48d8dd4afe13b3b53e83b5f5
+
+name:           haskell-programming-from-first-principles
+version:        0.1.0.0
+description:    Please see the README on GitHub at <https://github.com/githubuser/haskell-programming-from-first-principles#readme>
+homepage:       https://github.com/githubuser/haskell-programming-from-first-principles#readme
+bug-reports:    https://github.com/githubuser/haskell-programming-from-first-principles/issues
+author:         Kristin Brooks
+maintainer:     kristin.ruth.brooks@gmail.com
+copyright:      Copyright (c) 2020 Kristin Brooks
+license:        BSD3
+license-file:   LICENSE
+build-type:     Simple
+extra-source-files:
+    README.md
+    ChangeLog.md
+
+source-repository head
+  type: git
+  location: https://github.com/githubuser/haskell-programming-from-first-principles
+
+library
+  exposed-modules:
+      Lib
+  other-modules:
+      Paths_haskell_programming_from_first_principles
+  hs-source-dirs:
+      src
+  build-depends:
+      base >=4.7 && <5
+  default-language: Haskell2010
+
+executable haskell-programming-from-first-principles-exe
+  main-is: Main.hs
+  other-modules:
+      Paths_haskell_programming_from_first_principles
+  hs-source-dirs:
+      app
+  ghc-options: -threaded -rtsopts -with-rtsopts=-N
+  build-depends:
+      base >=4.7 && <5
+    , haskell-programming-from-first-principles
+  default-language: Haskell2010
+
+test-suite haskell-programming-from-first-principles-test
+  type: exitcode-stdio-1.0
+  main-is: Spec.hs
+  other-modules:
+      Paths_haskell_programming_from_first_principles
+  hs-source-dirs:
+      test
+  ghc-options: -threaded -rtsopts -with-rtsopts=-N
+  build-depends:
+      base >=4.7 && <5
+    , haskell-programming-from-first-principles
+  default-language: Haskell2010
