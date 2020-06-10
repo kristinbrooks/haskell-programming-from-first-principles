@@ -1,4 +1,4 @@
-module Exercises2Kb where
+module Exercises02Kb where
 
 example1  = x * y
   where x = 5
