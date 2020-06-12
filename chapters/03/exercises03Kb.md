@@ -53,3 +53,8 @@ Decide whether you think it will compile, then test in REPL and try to fix
 3. `concat ["<3", " Haskell"]`
 
     Will Compile
+    
+## Reading Syntax
+
+1.
+    
