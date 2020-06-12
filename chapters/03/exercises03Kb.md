@@ -37,4 +37,19 @@
    
     Yes
     
+## Syntax Errors
+
+Decide whether you think it will compile, then test in REPL and try to fix
+ the syntax errors where they occur.
+
+1. `++ [1, 2, 3] [4, 5, 6]`
+
+    Won't Compile; infix operator doesn't have parenthesis
     
+2. `'<3' ++ ' Haskell'`
+
+    Won't Compile; didn't use double quotes
+    
+3. `concat ["<3", " Haskell"]`
+
+    Will Compile
