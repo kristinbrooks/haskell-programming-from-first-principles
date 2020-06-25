@@ -136,8 +136,10 @@ Decide whether you think it will compile, then test in REPL and try to fix
        
       ~~take 4 "Curry is awesome!"~~ 
       
-      `"Curry is awesome!" !! 4` -- returned single quotes instead of double
-      ...is that ok? or do I have the wrong solution?
+      ~~"Curry is awesome!" !! 4 -- returned single quotes instead of double
+      ...is that ok? or do I have the wrong solution? --- wrong solution~~
+      
+      `take 1 $ drop 4 "Curry is awesome!"`
       
     c) given: `"Curry is awesome!"`
        return: `"awesome!"`
@@ -155,8 +157,6 @@ Decide whether you think it will compile, then test in REPL and try to fix
 5. In Exercises03Kb.hs
 
 6. This is ReverseKb.hs
-
---- chat about solutions 5 & 6, are they ok or are their ways they should
- have been done better?
-       
-     
+   
+   version 2 in Reverse2Kb.hs
+   
