@@ -1,6 +1,6 @@
 module Exercises03Kb where
 
--- Scope
+-- ## Scope
 
 -- problem 3
 -- area d = pi * (r * r)
@@ -10,7 +10,7 @@ module Exercises03Kb where
 area' d = pi * (r * r)
     where r = d / 2
 
--- Building Functions
+-- ## Building Functions
 
 -- problem 2
 -- a)
